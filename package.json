@@ -1,0 +1,16 @@
+{
+  "name": "calorie-calculator-diet-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A premium animated calorie calculator and diet tracker website with local storage.",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "@vitejs/plugin-legacy": "latest",
+    "vite": "latest"
+  },
+  "devDependencies": {}
+}
